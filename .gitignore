@@ -1,0 +1,33 @@
+# Binaries
+*.exe
+*.out
+*.test
+
+# Build output
+/bin/
+
+# Coverage
+coverage.out
+*.coverprofile
+
+# Dependencies (Go modules)
+vendor/
+
+# Environment variables
+# .env
+# .env.*
+
+# Logs
+*.log
+
+# IDEs / Editors
+.vscode/
+.idea/
+*.iml
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
